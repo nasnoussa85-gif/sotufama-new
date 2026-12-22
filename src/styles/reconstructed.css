@@ -1,0 +1,12 @@
+#read-progress {position:fixed;top:0;left:0;right:0;height:2px;z-index:70;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#d60537,#e5aa50,#2a9494)}
+.site-popover {position:absolute;top:100%;left:0;min-width:220px;padding:8px;background:white;border:1px solid #e6e8ed;border-radius:12px;box-shadow:0 10px 35px #0002;z-index:60}
+.site-popover a {display:block;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:600;color:var(--color-navy,#192839)}
+.site-popover a:hover,.site-popover a:focus-visible {background:#edf1f6}
+.site-lang-menu {left:auto;right:0;min-width:120px}
+.site-mobile-menu {background:white;padding:12px 20px;border-top:1px solid #e5e7eb;max-height:70vh;overflow:auto;}
+.site-mobile-menu a {display:block;padding:10px;color:var(--color-navy,#192839);font-weight:600}
+.site-mobile-menu .site-nested {padding-left:18px;font-size:13px}
+[data-reveal].reveal-now {animation:sotufoma-reveal .65s cubic-bezier(.25,.7,.25,1) both}
+@keyframes sotufoma-reveal {from {opacity:0;transform:translateY(24px)}to {opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){[data-reveal].reveal-now {animation:none}}
+[hidden] {display:none!important}
