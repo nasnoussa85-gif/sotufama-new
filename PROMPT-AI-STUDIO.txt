@@ -1,0 +1,11 @@
+Voici le projet modifiable du site SOTUFOMA NEW, reconstruit à partir de son export statique Next.js.
+
+Ne fais aucune refonte ni modification visuelle sans ma demande. Conserve les 44 pages françaises et anglaises, les 14 produits, leurs descriptions, caractéristiques et images originales. Ne crée aucune information commerciale fictive.
+
+Respecte l'architecture actuelle React + Vite : les pages sont dans src/pages, les composants communs dans src/components, les styles dans src/styles, les interactions dans src/interactions.js, les métadonnées et les routes dans src/routes.json. Toutes les images et polices doivent rester locales dans public.
+
+Effectue uniquement les modifications que je préciserai ensuite. Elles doivent être appliquées dans les deux langues lorsque nécessaires, sans casser les liens, le menu mobile, le slider, le formulaire de contact ou le référencement. Préserve les routes et les URL publiques.
+
+Le fichier contact.php est destiné à l'hébergement PHP et sa configuration SMTP réelle est volontairement absente de ce projet. Ne mets aucun identifiant SMTP dans le code source ou le dépôt.
+
+Avant toute livraison, exécute npm run build, vérifie les 44 pages et fournis le projet source complet avec le dossier dist généré, prêt à être déployé par FTP.
